@@ -107,7 +107,7 @@ def main(lat=None, lon=None, week=-1, n_sources=2, run_id="None"):
                         path,
                         lat=lat,
                         lon=lon,
-                        date=week,
+                        #date=week,
                         min_conf=0.03, # Lowered from 0.1 to brilliantly catch faint/secondary birds!
                     )
                     recording.analyze()
